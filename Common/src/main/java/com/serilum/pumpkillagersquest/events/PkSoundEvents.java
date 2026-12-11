@@ -1,6 +1,6 @@
 package com.serilum.pumpkillagersquest.events;
 
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 import com.serilum.pumpkillagersquest.data.Constants;
 import com.serilum.pumpkillagersquest.util.Util;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;

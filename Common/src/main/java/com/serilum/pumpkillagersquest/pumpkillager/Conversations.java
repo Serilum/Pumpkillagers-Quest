@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest.pumpkillager;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.pumpkillagersquest.util.*;
 import net.minecraft.ChatFormatting;
 import net.minecraft.commands.arguments.EntityAnchorArgument;

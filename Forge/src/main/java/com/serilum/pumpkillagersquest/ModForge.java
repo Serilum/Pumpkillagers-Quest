@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.pumpkillagersquest.forge.config.IntegrateForgeConfig;
 import com.serilum.pumpkillagersquest.forge.events.*;
 import com.serilum.pumpkillagersquest.forge.events.rendering.ForgeClientRenderEvent;

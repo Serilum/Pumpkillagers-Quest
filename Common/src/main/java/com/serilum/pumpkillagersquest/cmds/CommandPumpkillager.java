@@ -2,14 +2,14 @@ package com.serilum.pumpkillagersquest.cmds;
 
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
-import com.natamus.collective.functions.ItemFunctions;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.pumpkillagersquest.util.Data;
 import com.serilum.pumpkillagersquest.util.Reference;
 import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.Commands;
-import net.minecraft.server.permissions.Permissions;
 import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
@@ -18,7 +18,7 @@ import java.util.List;
 
 public class CommandPumpkillager {
 	public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
-		dispatcher.register(Commands.literal("pumpkillager").requires((iCommandSender) -> { return iCommandSender.permissions().hasPermission(Permissions.COMMANDS_ADMIN); })
+		dispatcher.register(Commands.literal("pumpkillager").requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ADMINS))
 			.then(Commands.literal("reset")
 			.then(Commands.argument("targets", EntityArgument.entities())
 			.executes((command) -> {

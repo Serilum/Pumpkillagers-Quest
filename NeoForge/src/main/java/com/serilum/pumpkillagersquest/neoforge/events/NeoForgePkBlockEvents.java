@@ -1,6 +1,6 @@
 package com.serilum.pumpkillagersquest.neoforge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.pumpkillagersquest.events.PkBlockEvents;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.Entity;

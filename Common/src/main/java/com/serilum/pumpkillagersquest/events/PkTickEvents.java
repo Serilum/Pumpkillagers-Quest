@@ -1,9 +1,9 @@
 package com.serilum.pumpkillagersquest.events;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.pumpkillagersquest.pumpkillager.Actions;
 import com.serilum.pumpkillagersquest.pumpkillager.Conversations;
 import com.serilum.pumpkillagersquest.pumpkillager.Manage;

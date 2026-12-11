@@ -1,8 +1,8 @@
 package com.serilum.pumpkillagersquest;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.*;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.*;
 import com.serilum.pumpkillagersquest.cmds.CommandPumpkillager;
 import com.serilum.pumpkillagersquest.events.*;
 import com.serilum.pumpkillagersquest.util.Reference;

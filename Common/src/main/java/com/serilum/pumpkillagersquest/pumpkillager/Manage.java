@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest.pumpkillager;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.pumpkillagersquest.config.ConfigHandler;
 import com.serilum.pumpkillagersquest.services.Services;
 import com.serilum.pumpkillagersquest.util.Data;

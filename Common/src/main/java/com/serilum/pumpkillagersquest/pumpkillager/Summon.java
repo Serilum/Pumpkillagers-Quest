@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest.pumpkillager;
 
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.pumpkillagersquest.config.ConfigHandler;
 import com.serilum.pumpkillagersquest.util.Reference;
 import com.serilum.pumpkillagersquest.util.Util;

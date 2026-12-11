@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest.events;
 
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.ExplosionFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.ExplosionFunctions;
 import com.serilum.pumpkillagersquest.pumpkillager.Conversations;
 import com.serilum.pumpkillagersquest.pumpkillager.Manage;
 import com.serilum.pumpkillagersquest.util.Data;

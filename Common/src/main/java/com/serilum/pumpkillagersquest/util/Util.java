@@ -1,8 +1,8 @@
 package com.serilum.pumpkillagersquest.util;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.BlockPosFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.BlockPosFunctions;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;

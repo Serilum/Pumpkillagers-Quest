@@ -2,7 +2,7 @@ package com.serilum.pumpkillagersquest.util;
 import com.serilum.pumpkillagersquest.util.Reference;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.ItemFunctions;
 import com.serilum.pumpkillagersquest.pumpkillager.Conversations;
 import com.serilum.pumpkillagersquest.pumpkillager.Manage;
 import com.serilum.pumpkillagersquest.pumpkillager.Summon;

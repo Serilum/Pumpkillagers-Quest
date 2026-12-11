@@ -1,6 +1,6 @@
 package com.serilum.pumpkillagersquest.neoforge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.pumpkillagersquest.cmds.CommandPumpkillager;
 import com.serilum.pumpkillagersquest.events.PkOtherEvents;
 import net.minecraft.world.level.Explosion;

@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest.events.rendering;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.functions.TaskFunctions;
 import com.serilum.pumpkillagersquest.data.Constants;
 import com.serilum.pumpkillagersquest.util.QuestData;
 import net.minecraft.ChatFormatting;

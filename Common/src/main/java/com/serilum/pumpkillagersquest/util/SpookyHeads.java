@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest.util;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.HeadFunctions;
+import com.serilum.collective.functions.HeadFunctions;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;

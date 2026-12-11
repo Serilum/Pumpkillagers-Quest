@@ -1,8 +1,8 @@
 package com.serilum.pumpkillagersquest.events;
 
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.pumpkillagersquest.config.ConfigHandler;
 import com.serilum.pumpkillagersquest.pumpkillager.Manage;
 import com.serilum.pumpkillagersquest.util.Data;

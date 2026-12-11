@@ -1,6 +1,6 @@
 package com.serilum.pumpkillagersquest.events;
 
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.pumpkillagersquest.pumpkillager.Actions;
 import com.serilum.pumpkillagersquest.pumpkillager.Conversations;
 import com.serilum.pumpkillagersquest.pumpkillager.Manage;

@@ -1,11 +1,11 @@
 package com.serilum.pumpkillagersquest.util;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.schematic.ParseSchematicFile;
-import com.natamus.collective.schematic.ParsedSchematicObject;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.schematic.ParseSchematicFile;
+import com.serilum.collective.schematic.ParsedSchematicObject;
 import com.serilum.pumpkillagersquest.events.rendering.ClientRenderEvent;
 import com.serilum.pumpkillagersquest.pumpkillager.Prisoner;
 import net.minecraft.ChatFormatting;

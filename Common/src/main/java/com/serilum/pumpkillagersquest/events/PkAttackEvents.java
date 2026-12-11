@@ -1,6 +1,6 @@
 package com.serilum.pumpkillagersquest.events;
 
-import com.natamus.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
 import com.serilum.pumpkillagersquest.pumpkillager.Conversations;
 import com.serilum.pumpkillagersquest.util.Data;
 import com.serilum.pumpkillagersquest.util.Reference;

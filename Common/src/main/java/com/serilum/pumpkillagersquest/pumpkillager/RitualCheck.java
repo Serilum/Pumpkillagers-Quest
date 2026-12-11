@@ -1,7 +1,7 @@
 package com.serilum.pumpkillagersquest.pumpkillager;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.BlockFunctions;
+import com.serilum.collective.functions.BlockFunctions;
 import com.serilum.pumpkillagersquest.util.QuestData;
 import com.serilum.pumpkillagersquest.util.Util;
 import net.minecraft.ChatFormatting;
